@@ -1,10 +1,12 @@
-#Conceptos
-- "Commit" -> Registrar un cambio, generando una versión del repositorio (foto)
+**Conceptos**
 
-- "staging area" -> cuando ponemos el comando add (zona de preparación)
 
-- "branch" -> rama - Linea de tiempo
+- *Commit* -> Registrar un cambio, generando una versión del repositorio (foto)
 
-- "merge" -> unión ramas - unir líneas de tiempo
+- *staging area* -> cuando ponemos el comando add (zona de preparación)
 
-- "Working directory" -> donde editamos o trabajos los archivos
+- *branch* -> rama - Linea de tiempo
+
+- *merge* -> unión ramas - unir líneas de tiempo
+
+- *Working directory* -> donde editamos o trabajos los archivos
